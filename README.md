@@ -26,9 +26,8 @@ inside the SZL Holdings platform monorepo so both copies can be compared at an
 exact source commit.
 
 No D-SLSA DOI is currently authorized. The previously proposed concept DOI
-`10.5281/zenodo.24239896` resolves to the Ouroboros Thesis v21 record
-`10.5281/zenodo.20490218`; it is not a D-SLSA deposit and must not be cited as
-one. A future D-SLSA release requires a new Zenodo deposition and a newly minted
+`10.5281/zenodo.24239896` identifies the vsp-otel software record. The Ouroboros Thesis v21
+record is `10.5281/zenodo.20490218`. Neither identifies a D-SLSA deposit. A future D-SLSA release requires a new Zenodo deposition and a newly minted
 concept DOI.
 
 ## Levels
