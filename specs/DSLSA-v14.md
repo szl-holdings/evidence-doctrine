@@ -135,10 +135,10 @@ the corresponding state to `VERIFIED`.
 
 The reference source is public at
 <https://github.com/szl-holdings/evidence-doctrine>. No D-SLSA DOI has been
-minted. The previously proposed concept DOI `10.5281/zenodo.24239896` resolves
-to the Ouroboros Thesis v21 record `10.5281/zenodo.20490218`, not this
-specification. D-SLSA requires a new Zenodo deposition and concept DOI; the
-unrelated Ouroboros DOI must not be repurposed.
+minted. The previously proposed concept DOI `10.5281/zenodo.24239896` identifies
+the vsp-otel software record. The Ouroboros Thesis v21 record is
+`10.5281/zenodo.20490218`. Neither identifies this specification. D-SLSA requires a new Zenodo deposition and concept DOI; these
+unrelated DOIs remain assigned to their existing records.
 
 Publication of source does not establish adoption, independent validation, or
 any D-SLSA level for an evaluated decision bundle.
