@@ -102,6 +102,8 @@ jobs:
         run: python -m compileall -q python
       - name: unittest suite (stdlib only, no dependencies)
         run: python python/test_evidence_doctrine.py
+      - name: Portability unittest suite (stdlib only, no dependencies)
+        run: python python/test_portability.py
 
   dual-implementation-gate:
     name: Both implementations stay wired to `test`
