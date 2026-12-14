@@ -30,6 +30,10 @@ No D-SLSA DOI is currently authorized. The previously proposed concept DOI
 record is `10.5281/zenodo.20490218`. Neither identifies a D-SLSA deposit. A future D-SLSA release requires a new Zenodo deposition and a newly minted
 concept DOI.
 
+## Scope and data boundary
+
+The package defines D-SLSA for evidence attached to governed decisions. Clinical status is UNKNOWN; the excerpt does not state that it is not a clinical tool or define a PHI or patient-data boundary.
+
 ## Levels
 
 | Level | Cumulative requirements |
@@ -44,6 +48,14 @@ Levels are cumulative. An unverified or absent requirement stops advancement at
 the preceding level. A signature by itself cannot imply D2, D3, or D4.
 
 ## Run
+
+## What this is NOT
+
+- It is a public reference implementation, not a certification.
+- A signature by itself cannot imply D2, D3, or D4.
+- Truthy values and marketing labels are not accepted as proof.
+- No D-SLSA DOI is currently authorized; neither listed DOI identifies a D-SLSA deposit.
+- Lambda uniqueness is not machine-checked; it is encoded as the open, gray Conjecture 1.
 
 ```text
 pnpm --filter @szl-holdings/evidence-doctrine test
